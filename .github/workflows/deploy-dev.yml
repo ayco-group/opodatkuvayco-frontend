@@ -90,6 +90,7 @@ jobs:
       VITE_GA_MEASUREMENT_ID: ${{ vars.VITE_GA_MEASUREMENT_ID }}
       VITE_DONATE_USDT_ADDRESS: ${{ vars.VITE_DONATE_USDT_ADDRESS }}
       VITE_TAX_FREE_THRESHOLD_UAH: ${{ vars.VITE_TAX_FREE_THRESHOLD_UAH }}
+      VITE_DPS_FILING_ENABLED: ${{ vars.VITE_DPS_FILING_ENABLED }}
     environment:
       name: staging
     steps:
