@@ -15,6 +15,7 @@ interface ImportMetaEnv {
   readonly VITE_GA_MEASUREMENT_ID?: string
   readonly VITE_DONATE_USDT_ADDRESS?: string
   readonly VITE_TAX_FREE_THRESHOLD_UAH: string
+  readonly VITE_DPS_FILING_ENABLED?: string
 }
 
 interface ImportMeta {
